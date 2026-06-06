@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ellenki Vaishnavi | Portfolio</title>
+    <meta name="description" content="Portfolio of Ellenki Vaishnavi, an AIML enthusiast.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Abstract Backgrounds -->
+    <div class="bg-grid"></div>
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+    <div class="glow-orb glow-orb-3"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Vaishnavi<span class="gradient-text"></span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section-padding">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="greeting reveal">Welcome to my space</p>
+                <h1 class="hero-title reveal" style="transition-delay: 0.1s;">
+                    I'm <span class="gradient-text type-anim">Ellenki Vaishnavi</span>
+                </h1>
+                <h2 class="role reveal" style="transition-delay: 0.2s;">
+                    <i class="fa-solid fa-code"></i> AI & ML Enthusiast
+                </h2>
+                <p class="hero-desc reveal" style="transition-delay: 0.3s;">
+                    Passionate about Artificial Intelligence, Machine Learning, and building innovative tech solutions that make a real-world impact.
+                </p>
+                <div class="hero-actions reveal" style="transition-delay: 0.4s;">
+                    <a href="#projects" class="btn primary-btn">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#about" class="btn secondary-btn">More About Me</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal" style="transition-delay: 0.5s;">
+                <div class="hero-image-box glass-card">
+                    <!-- Replace the src attribute with your actual photo path (e.g., "photo.jpg") -->
+                    <img src="image1.png" alt="Ellenki Vaishnavi" class="profile-photo" id="user-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="about section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content glass-card">
+                <div class="about-icon-wrapper">
+                    <i class="fa-solid fa-user-astronaut about-icon"></i>
+                </div>
+                <div class="about-text">
+                    <p>Hello! I am a 3rd year BTech student currently pursuing my degree in <strong>Artificial Intelligence and Machine Learning</strong> at Kamala Institute of Technology and Science.</p>
+                    <p>I have a strong foundation in database management, programming, and algorithmic problem-solving. I thrive on bringing ideas to life through logical structuring and exploring new tech stacks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="education section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Education Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <h3>BTech in AI & ML</h3>
+                        <p class="institute">Kamala Institute of Technology and Science</p>
+                        <p class="year"><i class="fa-regular fa-calendar"></i> 3rd Year Student</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"><i class="fa-solid fa-book-open"></i></div>
+                    <div class="timeline-content">
+                        <h3>Intermediate</h3>
+                        <p class="institute">SR Junior College</p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                    <div class="timeline-content">
+                        <h3>10th Grade</h3>
+                        <p class="institute">Sidharatha High School</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <i class="fa-brands fa-python skill-icon" style="color: #4B8BBE;"></i>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-database skill-icon" style="color: #6366f1;"></i>
+                    <h3>SQL</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-server skill-icon" style="color: #a855f7;"></i>
+                    <h3>DBMS</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-code skill-icon" style="color: #10b981;"></i>
+                    <h3>DSA</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fa-solid fa-lightbulb skill-icon" style="color: #f59e0b;"></i>
+                    <h3>Problem Solving</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card group">
+                    <div class="project-img-wrapper">
+                        <div class="project-img bg-grad-1">
+                            <i class="fa-solid fa-bowl-food abstract-icon"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://vaishnaviellenki.github.io/frn/" class="overlay-btn"><i class="fa-brands fa-github"></i> View App</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Food Rescue Network</h3>
+                        <p>A project dedicated to connecting excess food supplies to areas in need, reducing waste and fighting hunger.</p>
+                        <div class="tags">
+                            <span class="tag">Problem Solving</span>
+                            <span class="tag">System Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card group">
+                    <div class="project-img-wrapper">
+                        <div class="project-img bg-grad-2">
+                            <i class="fa-solid fa-city abstract-icon"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="overlay-btn"><i class="fa-brands fa-github"></i> View App</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Civic Issues Platform</h3>
+                        <p>A platform and analysis tool exploring and solving everyday civic challenges within the community.</p>
+                        <div class="tags">
+                            <span class="tag">DBMS</span>
+                            <span class="tag">SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Event Management System -->
+                <div class="project-card glass-card group">
+                    <div class="project-img-wrapper">
+                        <div class="project-img bg-grad-3">
+                            <i class="fa-solid fa-calendar-check abstract-icon"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="overlay-btn"><i class="fa-brands fa-github"></i> View App</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Event Management System</h3>
+                        <p>A comprehensive system to organize, track, and manage events efficiently. Features user registration and event scheduling.</p>
+                        <div class="tags">
+                            <span class="tag">Web Dev</span>
+                            <span class="tag">Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="certifications section-padding">
+        <div class="container reveal">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-list">
+                <div class="cert-item glass-card">
+                    <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <div class="cert-details">
+                        <h4>SQL Certification</h4>
+                        <p class="cert-issuer">Demonstrated proficiency in database querying.</p>
+                    </div>
+                </div>
+                <div class="cert-item glass-card">
+                    <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <div class="cert-details">
+                        <h4>DBMS Certification</h4>
+                        <p class="cert-issuer">Expertise in Database Management Systems architecture.</p>
+                    </div>
+                </div>
+                <div class="cert-item glass-card">
+                    <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                    <div class="cert-details">
+                        <h4>Eduskills Virtual Internships</h4>
+                        <p class="cert-issuer">Completed practical industry-level virtual training.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h2 class="gradient-text">Let's Connect</h2>
+            <p>I'm always open to discussing new opportunities or collaborations.</p>
+            <div class="social-links">
+                <a href="#" class="social-btn glass-card"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="social-btn glass-card"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:vaisnavi@example.com" class="social-btn glass-card"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p class="copyright">© 2026 Ellenki Vaishnavi. Crafted with Passion.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
